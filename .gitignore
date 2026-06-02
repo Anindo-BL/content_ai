@@ -22,3 +22,17 @@ venv/
 # and all its contents
 trial/
 temp_notes/
+
+# --- LOG FILES ---
+# Ignore log files
+*.log
+logs/
+
+# --- PYTEST CACHE ---
+# Ignore pytest cache directory
+.pytest_cache/
+
+# ---Data files---
+# Ignore data files
+data/
+
