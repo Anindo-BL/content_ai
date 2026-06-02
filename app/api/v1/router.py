@@ -23,13 +23,13 @@ from app.api.v1.routers.health import router as health_router
 api_v1_router = APIRouter()
 
 # ── Registered sub-routers ─────────────────────────────────────────────────────
-# Health  (T-004)  — no auth required, no prefix beyond /api/v1
+# Health  — no auth required, no prefix beyond /api/v1
 api_v1_router.include_router(health_router)
 
 # Future routers — uncomment as each user story is implemented:
-# US-02 / US-03  auth
-# from app.api.v1.routers.auth import router as auth_router
-# api_v1_router.include_router(auth_router, prefix="/auth", tags=["Auth"])
+# auth
+from app.api.v1.routers.auth import router as auth_router
+api_v1_router.include_router(auth_router, prefix="/auth", tags=["Auth"])
 
 # US-06  content generation
 # from app.api.v1.routers.content import router as content_router
